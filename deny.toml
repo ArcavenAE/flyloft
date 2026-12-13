@@ -1,5 +1,9 @@
 [advisories]
-ignore = []
+ignore = [
+    # RUSTSEC-2026-0543 (chrono 0.4.45, unmaintained, all versions affected).
+    # Re-check by 2026-12-27.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no safe upgrade; replacement tracked in https://github.com/ArcavenAE/flyloft/issues/84; re-check by 2026-12-27" },
+]
 
 [licenses]
 # Permissive allow list. Adding a new license requires explicit review.

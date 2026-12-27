@@ -1,8 +1,8 @@
 [advisories]
 ignore = [
-    # RUSTSEC-2026-0543 (chrono 0.4.45, unmaintained, all versions affected).
-    # Re-check by 2026-12-27.
-    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no safe upgrade; replacement tracked in https://github.com/ArcavenAE/flyloft/issues/84; re-check by 2026-12-27" },
+    # RUSTSEC-2026-0543 (chrono, unmaintained, all versions affected, no
+    # patched release). Re-check 2027-01-23.
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained, no patched release; used directly by flyloft-core; replacement tracked in https://github.com/ArcavenAE/flyloft/issues/84; re-check by 2027-01-23" },
 ]
 
 [licenses]
